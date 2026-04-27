@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\oop5.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86ED9959-AFB5-8F7E-9655-3A493C30BC99}|..\\UnitTest8\\UnitTest8.vcxproj|C:\\Users\\User\\source\\repos\\UnitTest8\\UnitTest8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA50F0B-8D13-4DCC-851D-F0432AF6DF13}|oop5.1.vcxproj|C:\\Users\\User\\source\\repos\\oop5.1\\oop5.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1BA50F0B-8D13-4DCC-851D-F0432AF6DF13}|oop5.1.vcxproj|solutionrelative:oop5.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA50F0B-8D13-4DCC-851D-F0432AF6DF13}|oop5.1.vcxproj|C:\\Users\\User\\source\\repos\\oop5.1\\Line.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1BA50F0B-8D13-4DCC-851D-F0432AF6DF13}|oop5.1.vcxproj|solutionrelative:Line.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA50F0B-8D13-4DCC-851D-F0432AF6DF13}|oop5.1.vcxproj|C:\\Users\\User\\source\\repos\\oop5.1\\line.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1BA50F0B-8D13-4DCC-851D-F0432AF6DF13}|oop5.1.vcxproj|solutionrelative:line.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest8.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\UnitTest8\\UnitTest8.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest8\\UnitTest8.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\UnitTest8\\UnitTest8.cpp",
+              "RelativeToolTip": "..\\UnitTest8\\UnitTest8.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T22:18:17.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Line.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\oop5.1\\Line.cpp",
+              "RelativeDocumentMoniker": "Line.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\oop5.1\\Line.cpp",
+              "RelativeToolTip": "Line.cpp",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T22:11:23.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "line.h",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\oop5.1\\line.h",
+              "RelativeDocumentMoniker": "line.h",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\oop5.1\\line.h",
+              "RelativeToolTip": "line.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-27T22:10:28.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "oop5.1.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\oop5.1\\oop5.1.cpp",
+              "RelativeDocumentMoniker": "oop5.1.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\oop5.1\\oop5.1.cpp",
+              "RelativeToolTip": "oop5.1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T22:10:02.753Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
